@@ -94,6 +94,7 @@ export const skillGroups = [
     skills: [
       { name: "Java", proof: "assets/skills/java.webp" },
       { name: "Python", proof:"assets/skills/python.webp"   },
+      {name:"SQL" }
     ],
   },
   //  {
@@ -116,15 +117,16 @@ export const skillGroups = [
       },
        { name: "TypeScript", proof: null },   
         { name: "Bootstrap", proof: null },   
-       { name: "Tailwind CSS", proof: null },
+      //  { name: "Tailwind CSS", proof: null },
     ],
   },
   {
     category: "⚙️ Backend & APIs",
     skills: [
       { name: "Node.js / Express", proof: "assets/skills/nodejs.webp" },
+      {name:"Nestjs" },
        { name: "FastAPI", proof: "assets/skills/nodejs.webp" },
-      { name: "SpringBoot", proof: "assets/skills/springboot.webp" },    
+      { name: "SpringBoot [Basics]", proof: "assets/skills/springboot.webp" },    
       { name: "REST APIs", proof: "assets/skills/springboot.webp" },
     ],
   },
@@ -148,7 +150,7 @@ export const skillGroups = [
       { name: "Figma", proof: "assets/skills/figma.webp" },
       { name: "PostMan", proof: "assets/skills/postman.webp"},
       { name: "Vercel", proof: "assets/skills/vercel.webp" },
-      //  { name: "Render", proof: null },
+       { name: "Nmap & BurpSuite", proof: null },
       // { name: "Docker ", proof: "assets/skills/docker.webp" },
     ],
   },
@@ -173,9 +175,9 @@ export const projects = [
 
     github: "https://github.com/shreemathi-1/promptGuard",
     // live: "",
-    video: "",
+    video: "/assets/projects/videos/promptguard-project-video-1-mp4-to-webm.webm",
     screenshots: [
-      "/assets/projects/promptGuard.webp",
+      // "/assets/projects/promptGuard.webp",
       // "/assets/placeholders/project-placeholder.svg",
       // "/assets/placeholders/project-placeholder.svg",
     ],
