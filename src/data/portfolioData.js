@@ -161,24 +161,22 @@ export const skillGroups = [
 export const projects = [
   {
     id: "Pre-Prompt Sensitive Data Protection System",
-    name: "Pre-Prompt Sensitive Data Protection System WebApp",
+    name: "AI-Powered Data Leak Prevention System for AI Prompts and Source Code ",
     tagline:
       "A Web Application and also a VS Code Plugin to detect and mask sensitive data",
     description: [
-      "Developed a pre-prompt security checker where users enter prompts intended for AI chatbots, ",
-      "which are scanned for sensitive information such as email addresses, phone numbers, API keys,",
-      "and IP addresses using pattern matching and predefined security rules.",
-      "Implemented optional data masking, allowing users to mask detected sensitive information before",
-      "copying or using the sanitized prompt in an AI chatbot.",
+      "Built a full-stack security web app that detects and masks sensitive data (card numbers, Aadhaar,",
+"API keys) before it reaches AI chatbots or git commits. It combines regex rules with local ML models",
+"and ships as a web app, a git pre-commit hook and a VS Code extension.",
+"Tech stack: React, Python, Node.js, Express, PostgreSQL, VS Code Extension API, FastAPI",
     ],
     tech: ["React", " Node.js", "Express.js", "PostgresSQL"],
 
     github: "https://github.com/shreemathi-1/promptGuard",
     // live: "",
-    video: "/assets/projects/videos/promptguard-project-video-1-mp4-to-webm.webm",
+    video: "public/assets/projects/videos/promptguard-project-video.webm",
     screenshots: [
-      // "/assets/projects/promptGuard.webp",
-      // "/assets/placeholders/project-placeholder.svg",
+      "/assets/projects/promptGuard.webp",
       // "/assets/placeholders/project-placeholder.svg",
     ],
   },
