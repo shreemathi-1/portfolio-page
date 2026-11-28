@@ -15,9 +15,9 @@ export const profile = {
     "AI developer",
   ],
   tagline:
-    "I build clean, functional web applications and backend services using React.js,Node.js, and REST APIs and have a",
+    ["I build clean, functional web applications and backend services using React.js,Node.js, and REST APIs and have a",
     "strong foundation in Java, Object-Oriented Programming, Data Structures and Algorithms, SQL and ",
-    "good at MERN stack applications, AI/ML applications, and software development.",
+    "good at MERN stack applications, AI/ML applications, and software development.",],
   location: "Coimbatore, Tamil Nadu, India",
   photo: "/assets/profile.webp",
   resumeFile: "/assets/shreemathi_Resume.pdf",
