@@ -177,7 +177,7 @@ export const projects = [
 
     github: "https://github.com/shreemathi-1/promptGuard",
     // live: "",
-    video: "public/assets/projects/videos/promptguard-project-video.webm",
+    video: "/assets/projects/videos/promptguard-project-video.webm",
     screenshots: [
       "/assets/projects/promptGuard.webp",
       // "/assets/placeholders/project-placeholder.svg",
@@ -239,6 +239,26 @@ export const projects = [
 // "photo" is kept for reference but the timeline layout does not display it.
 export const internships = [
   {
+    id: "internship-3",
+    company: "J2LS Digital Solutions ",
+    role: "Backend Developer Intern",
+    duration: "November 2026 – Present",
+    // length: "Present",
+    location: "Remote",
+    // photo: "/assets/internships/",
+    // certificate: "/assets/internships/web_deve_Intern.webp",
+    description:
+    [
+      "Experienced in developing real-world projects using Nodejs and NestJS Framework and gained collorating on product deployment, production services ",
+   ],
+    highlights: 
+    [
+      "Skilled in building scalable RESTful APIs using Node.js and NestJS",
+      "Integrated backend services with Angular and Flutter applications, and database connectivity in a current project.",
+   ],
+    tech: ["Nodejs", "Nestjs", "PostgresQL","Javascript","Angular and Flutter Application Connectivity"],
+  },
+  {
     id: "internship-1",
     company: "Tamil Nadu Government Cyber Crime Wing – Chennai",
     role: "Web Developer Intern",
@@ -250,7 +270,7 @@ export const internships = [
     description:
     [
       "Developed a role-based Daily Situation Report (DSR) web app for managing cybercrime reports across",
-      "multiple police stations using ReactJS, Postgres, Supabase, and RESTful APIs.",
+      "Multiple police stations using ReactJS, Postgres, Supabase, and RESTful APIs.",
   ],
     highlights: [
       "Developed a role-based Daily Situation Report (DSR) web app for managing cybercrime reports across",
