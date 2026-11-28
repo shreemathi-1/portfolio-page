@@ -10,20 +10,23 @@ export const profile = {
   role: "Software Developer — Fresher",
   // Shown as the dot-separated line above the name in the hero.
   roles: [
-    "AI developer",
-    "Software Developer",
-    "MERN stack developer",
     "Web Developer",
+    "MERN stack developer",
+    "AI developer",
   ],
   tagline:
-    "I build clean, functional web applications and back every claim on this page with a screenshot, a certificate, or a working link.",
+    "I build clean, functional web applications and backend services using React.js,Node.js, and REST APIs and have a",
+    "strong foundation in Java, Object-Oriented Programming, Data Structures and Algorithms, SQL and ",
+    "good at MERN stack applications, AI/ML applications, and software development.",
   location: "Coimbatore, Tamil Nadu, India",
   photo: "/assets/profile.webp",
   resumeFile: "/assets/shreemathi_Resume.pdf",
   about: [
     " I’m a Computer Science Engineering student specializing in Cyber Security, with a strong interest in building practical software that solves real problems.",
-    "I enjoy working across the stack—from designing responsive interfaces and developing backend APIs to integrating databases, authentication, and AI-powered features. My projects have taken me from full-stack web applications and security tools to RAG-based chatbots and developer-focused AI solutions, giving me hands-on experience beyond classroom concepts.",
-    "I’m particularly interested in Java, Full Stack Development, AI/LLM applications, and problem solving. I like understanding how things work under the hood, turning an idea into a working product, and continuously improving the implementation rather than stopping at a basic prototype.",
+    "I enjoy working across the stack—from designing responsive interfaces and developing backend APIs to integrating databases, authentication, and AI-powered features.", 
+    "My projects have taken me from full-stack web applications and security tools to RAG-based chatbots and developer-focused AI solutions, giving me hands-on experience beyond classroom concepts.",
+    "I’m particularly interested in Java, Full Stack Development, AI/LLM applications, and problem solving. ",
+    "I like understanding how things work under the hood, turning an idea into a working product, and continuously improving the implementation rather than stopping at a basic prototype.",
   ],
   socials: {
     github: "https://github.com/shreemathi-1",
@@ -93,7 +96,7 @@ export const skillGroups = [
     category: "💻 Programming Languages",
     skills: [
       { name: "Java", proof: "assets/skills/java.webp" },
-      { name: "Python", proof:"assets/skills/python.webp"   },
+      { name: "Python [Intermediate] ", proof:"assets/skills/python.webp"   },
       {name:"SQL" }
     ],
   },
@@ -125,8 +128,8 @@ export const skillGroups = [
     skills: [
       { name: "Node.js / Express", proof: "assets/skills/nodejs.webp" },
       {name:"Nestjs" },
-       { name: "FastAPI", proof: "assets/skills/nodejs.webp" },
-      { name: "SpringBoot [Basics]", proof: "assets/skills/springboot.webp" },    
+       { name: "FastAPI [Intermediate]", proof: "assets/skills/nodejs.webp" },
+      { name: "SpringBoot [Intermediate]", proof: "assets/skills/springboot.webp" },    
       { name: "REST APIs", proof: "assets/skills/springboot.webp" },
     ],
   },
@@ -135,7 +138,7 @@ export const skillGroups = [
     skills: [
       { name: "MySQL", proof: "assets/skills/sql-1.webp"},
       { name: "PostgreSQL", proof: "assets/skills/postgres.webp" },
-       { name: "MongoDB" },
+       { name: "MongoDB [Intermediate]" },
       //  , proof: "assets/skills/postgres.webp"
     //  {
     //     name: "AWS (basics)",

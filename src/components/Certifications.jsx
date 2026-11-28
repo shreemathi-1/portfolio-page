@@ -19,7 +19,6 @@ export default function Certifications() {
         <SectionReveal className="section-head">
           <p className="section-eyebrow">Credentials</p>
           <h2>Certifications</h2>
-          <p>Each card is the certificate itself — click one to see it full size.</p>
         </SectionReveal>
 
         <div className="cert-tabs" role="tablist">

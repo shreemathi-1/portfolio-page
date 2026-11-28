@@ -16,7 +16,6 @@ export default function Skills() {
         <SectionReveal className="section-head">
           <p className="section-eyebrow">Technical expertise</p>
           <h2>Skills &amp; Technologies</h2>
-          <p>Every skill has a “View POC” button — it opens the proof behind that skill, whether that is a screenshot, a certificate or a short clip.</p>
         </SectionReveal>
 
         <div className="skills-cards">

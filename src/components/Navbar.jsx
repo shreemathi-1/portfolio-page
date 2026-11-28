@@ -3,9 +3,9 @@ import { profile } from '../data/portfolioData'
 
 const LINKS = [
   { href: '#about', label: 'About' },
-  { href: '#skills', label: 'Skills' },
-  { href: '#projects', label: 'Projects' },
   { href: '#experience', label: 'Experience' },
+  { href: '#projects', label: 'Projects' },
+  { href: '#skills', label: 'Skills' },
   { href: '#certifications', label: 'Certifications' },
   { href: '#highlights', label: 'Highlights' },
   { href: '#contact', label: 'Contact' },    
@@ -30,7 +30,7 @@ export default function Navbar() {
     <header className="navbar">
       <div className="container">
         <a href="#top" className="nav-brand">
-          <span>{profile.name.split(' ')[0]}.</span>
+          <span>{profile.name.split(' ')[0]}</span> <span>{profile.name.split(' ')[1]}</span>
         </a>
         <nav className={`nav-links ${open ? 'open' : ''}`}>
           {LINKS.map((l) => (

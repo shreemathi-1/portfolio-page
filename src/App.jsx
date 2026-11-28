@@ -17,9 +17,9 @@ export default function App() {
       <Hero />
       {/* <StatsBar /> */}
       <About />
+       <Internships />
+       <Projects />
       <Skills />
-      <Projects />
-      <Internships />
       <Certifications />
       <Highlights />
       <Contact />
