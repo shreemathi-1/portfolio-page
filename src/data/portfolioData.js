@@ -163,7 +163,7 @@ export const skillGroups = [
 // Each project can include a gallery of screenshots and/or a demo video.
 export const projects = [
   {
-    id: "Pre-Prompt Sensitive Data Protection System",
+    id: "PromptGuard - Pre-Prompt Sensitive Data Protection System",
     name: "AI-Powered Data Leak Prevention System for AI Prompts and Source Code ",
     tagline:
       "A Web Application and also a VS Code Plugin to detect and mask sensitive data",
@@ -176,11 +176,22 @@ export const projects = [
     tech: ["React", " Node.js", "Express.js", "PostgresSQL"],
 
     github: "https://github.com/shreemathi-1/promptGuard",
+    demo: "", // YouTube link, e.g. "https://youtu.be/VIDEO_ID"
+    documentation: "", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
     // live: "",
-    video: "/assets/projects/videos/promptguard-project-video.webm",
+    // video: "",
     screenshots: [
-      "/assets/projects/promptGuard.webp",
-      // "/assets/placeholders/project-placeholder.svg",
+      "/assets/projects/promptGuard-1.webp",
+      "/assets/projects/promptGuard-2.webp",
+      "/assets/projects/promptGuard-3.webp",
+      "/assets/projects/promptGuard-4.webp",
+      "/assets/projects/promptGuard-5.webp",
+      "/assets/projects/promptGuard-6.webp",
+      "/assets/projects/promptGuard-7.webp",
+      "/assets/projects/promptGuard-8.webp",
+      "/assets/projects/promptGuard-9.webp",
+      "/assets/projects/promptGuard-10.webp",
+      "/assets/projects/promptGuard-11.webp",
     ],
   },
   {
@@ -196,8 +207,9 @@ export const projects = [
     tech: ["React", "NodeJS", "ExpressJS", "Gemini API", "GitHub API", "Vercel"],
 
     github: "https://github.com/shreemathi-1/repoIntelligence",
+    demo: "", // YouTube link, e.g. "https://youtu.be/VIDEO_ID"
+    documentation: "", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
     // live: "https://spendwise-demo.onrender.com",
-    video: "",
     screenshots: [
       "/assets/projects/repomind-1.webp",
       // "/assets/placeholders/project-placeholder.svg",
@@ -217,8 +229,9 @@ export const projects = [
      ],
     tech: ["Python", "FastAPI", "ChromaDB", "Sentence-Transformers", "Groq API"],
     github: "https://github.com/shreemathi-1/Website-Integrated-RAG-Based-College-Q-A-Chatbot",
+    demo: "", // YouTube link, e.g. "https://youtu.be/VIDEO_ID"
+    documentation: "", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
     // live: "https://recipe-radar-demo.vercel.app",
-    video: "",
     screenshots: ["/assets/projects/rag-bot-1.webp"],
   },
   {
@@ -229,9 +242,27 @@ export const projects = [
       "Built a multi-agent harness on custom agents and Agent Skills that automates the software development lifecycle (SDLC), from user stories through requirements, planning, UI/UX Designing, architecture, developing, testing, reviewing and releasing products that can be used in any project folders in GitHub Copilot, claude code or any IDEs.",
     tech: ["Agent Skills", "multi-agent orchestration", "GitHub Copilot Custom Agents", "Claude Code"],
     github: "https://github.com/shreemathi-1/SDLC-agents",
+    demo: "", // YouTube link, e.g. "https://youtu.be/VIDEO_ID"
+    documentation: "", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
     live: "",
-    video: "",
     screenshots: ["/assets/projects/sdlc-project.webp"],
+  },
+    {
+    id: "Hotel Explorer Web Application",
+    name: "Hotel Explorer Web Application",
+    tagline: "A frontend-only Hotel Listing web application with full CRUD flows built using React",
+    description:
+     [
+ "Built a responsive hotel listing SPA with React and Redux Toolkit, with a card-based layout, title search, price-range filter, sorting, pagination and a list/grid view toggle, styled to follow a given sample UI.",
+"Implemented a single reusable form component for adding and editing hotels, with field validation, image upload preview and a success popup on deletion.",
+"Created a detail page with an embedded OpenStreetMap map and Geolocation API distance, plus dynamic meta tags using React Helmet Async and alt text on all images. Data is served by a mock API layer with dummy data.",
+     ],
+    tech: ["React", "Redux Toolkit", "React Router", "React Helmet Async", "JavaScript", "CSS3", "Vite", "Geolocation API"],
+    github: "https://github.com/shreemathi-1/Hotel-Explorer-Web-Application",
+    demo: "", // YouTube link, e.g. "https://youtu.be/VIDEO_ID"
+    documentation: "", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
+     live: "https://hotel-explorer-web-application.vercel.app/",
+    screenshots: ["/assets/projects/hotel-1.webp","/assets/projects/hotel-2.webp","/assets/projects/hotel-3.webp","/assets/projects/hotel-4.webp"],
   },
 ];
 
