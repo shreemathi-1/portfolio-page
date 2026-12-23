@@ -154,7 +154,9 @@ export const skillGroups = [
       { name: "PostMan", proof: "assets/skills/postman.webp"},
       { name: "Vercel", proof: "assets/skills/vercel.webp" },
        { name: "Nmap & BurpSuite", proof: null },
-      // { name: "Docker ", proof: "assets/skills/docker.webp" },
+      { name: "Framer", proof: null },
+      { name: "Jira & Notion", proof: null },
+      { name: "n8n", proof: null },
     ],
   },
  
@@ -177,7 +179,7 @@ export const projects = [
 
     github: "https://github.com/shreemathi-1/promptGuard",
     demo: "", // YouTube link, e.g. "https://youtu.be/VIDEO_ID"
-    documentation: "", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
+    documentation: "https://drive.google.com/file/d/174pAb7vDGoNPPbq0ArCgBG4ZVlkhzwKX/view?usp=drive_link", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
     // live: "",
     // video: "",
     screenshots: [
@@ -259,11 +261,12 @@ export const projects = [
      ],
     tech: ["React", "Redux Toolkit", "React Router", "React Helmet Async", "JavaScript", "CSS3", "Vite", "Geolocation API"],
     github: "https://github.com/shreemathi-1/Hotel-Explorer-Web-Application",
-    demo: "", // YouTube link, e.g. "https://youtu.be/VIDEO_ID"
-    documentation: "", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
+    demo: "https://youtu.be/hvVIXwwhpyg", // YouTube link, e.g. "https://youtu.be/VIDEO_ID"
+    documentation: "https://drive.google.com/file/d/1IoTbHe8i6frFVoawbxLGq4N1mtKyGH4q/view?usp=drive_link", // PDF link, e.g. "/assets/docs/project.pdf" or a Google Drive link
      live: "https://hotel-explorer-web-application.vercel.app/",
     screenshots: ["/assets/projects/hotel-1.webp","/assets/projects/hotel-2.webp","/assets/projects/hotel-3.webp","/assets/projects/hotel-4.webp"],
   },
+  
 ];
 
 // Rendered as the Experience timeline. "highlights" are the arrow bullets;
@@ -312,7 +315,7 @@ export const internships = [
   {
     id: "internship-2",
     company: "Hackup Technologies",
-    role: "Web Testing Intern",
+    role: "Cyber Security Intern",
     duration: "Jun 2025",
     length: "15 days",
     location: "Hybrid - Coimbatore",
